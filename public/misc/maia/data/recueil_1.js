@@ -246,7 +246,7 @@ const recueil = {
             `
         },
         {
-            "author": "Maia",
+            "author": "Maia & Dorian",
             "title": "Can ma Dice",
             "date": "11/10/2026",
             // "note": "",
@@ -273,7 +273,7 @@ const recueil = {
             `
         },
         {
-            "author": "Maia",
+            "author": "Maia & Dorian",
             "title": "Choisit ton combatant",
             "date": "11/10/2026",
             // "note": "",
@@ -303,7 +303,7 @@ const recueil = {
             `
         },
         {
-            "author": "Maia",
+            "author": "Dorian",
             "title": "La conquête de la qequette",
             "date": "11/10/2026",
             // "note": "",
@@ -326,7 +326,7 @@ const recueil = {
             `
         },
         {
-            "author": "Maia",
+            "author": "Maia & Dorian",
             "title": "Léonie Brejneva",
             "date": "11/10/2026",
             // "note": "",
