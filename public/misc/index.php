@@ -62,7 +62,7 @@
         <div class="Misc">
             <h2>Lasnelus <code>Friend</code></h2>
 
-            <h3 id="pagesNav"><a href="https://github.com/lasnelus/GSort">GSort
+            <h3 id="pagesNav"><a href="https://github.com/lasnelus/GSort" target="_blank">GSort
                 <!-- <svg id="redirect" xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2" stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-external-link">
                     <path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" />
                     <path d="M11 13l9 -9" />
@@ -71,6 +71,22 @@
             </a></h3>
             <p>
                 » A very good sorting algorithm, works in (or bellow) O(n) for any list!
+            </p>
+        </div>
+
+
+        <div class="Misc">
+            <h2>Bounci <code>Friend</code></h2>
+
+            <h3 id="pagesNav"><a href="https://bounci.fr" target="_blank">Portfolio
+                <!-- <svg id="redirect" xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2" stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-external-link">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" />
+                    <path d="M11 13l9 -9" />
+                    <path d="M15 4h5v5" />
+                </svg> -->
+            </a></h3>
+            <p>
+                » A very good friend of mine ! Check out his portfolio, I love it !
             </p>
         </div>
 
