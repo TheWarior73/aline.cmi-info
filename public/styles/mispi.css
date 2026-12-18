@@ -1,0 +1,222 @@
+/* ============================================== */
+/*   Page-specific styles for /USMB/MISPI/        */
+/*   Extends /styles/global.css & /styles/notes.css */
+/* ============================================== */
+
+main #mispi-page {
+	padding-bottom: 3rem;
+}
+
+.mispi-meta {
+	padding: 1em 0;
+}
+
+/* Section headings */
+#mispi-page h2 {
+	margin-top: 2.25rem;
+	margin-bottom: 0.85rem;
+	padding-bottom: 0.25rem;
+	border-bottom: var(--h2-underline) solid var(--secondary);
+	color: var(--accent);
+}
+
+#mispi-page h3 {
+	margin-top: 1.25rem;
+	margin-bottom: 0.5rem;
+	color: var(--tertiary100);
+}
+
+/* Key facts grid */
+.facts-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 0.9rem;
+	margin: 1rem 0 1.5rem 0;
+}
+
+.fact-card {
+	background-color: var(--success-background);
+	border: 1px solid var(--success);
+	border-radius: 8px;
+	padding: 0.85rem 1rem;
+	text-align: left;
+	transition: 0.25s ease;
+}
+
+.fact-card:hover {
+	border-color: var(--info);
+	background: var(--info-background);
+
+	.fact-label {
+		color: var(--info);
+	}
+}
+
+.fact-label {
+	display: block;
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: var(--tertiary100);
+	margin-bottom: 0.25rem;
+}
+
+.fact-value {
+	display: block;
+	font-size: 1.05rem;
+	font-weight: 600;
+	color: var(--accent);
+}
+
+.fact-sub {
+	display: block;
+	font-size: 0.85rem;
+	color: var(--light-gray);
+	margin-top: 0.2rem;
+}
+
+/* Glossary / University terms */
+.glossary-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+	gap: 1rem;
+	margin: 1rem 0 1.5rem 0;
+}
+
+.glossary-card {
+	background-color: rgba(30, 81, 40, 0.14);
+	border: 1px solid var(--secondary);
+	border-radius: 8px;
+	padding: 1rem 1.15rem;
+	text-align: left;
+}
+
+.glossary-card h3 {
+	margin-top: 0;
+	margin-bottom: 0.45rem;
+	font-size: 1.05rem;
+	color: var(--tertiary);
+}
+
+.glossary-card p {
+	margin: 0.35rem 0;
+	font-size: 0.94rem;
+	color: var(--light-gray);
+	text-align: left;
+}
+
+.glossary-card ul {
+	margin: 0.4rem 0 0 0;
+	padding-left: 1.2rem;
+	font-size: 0.92rem;
+	color: var(--light-gray);
+	text-align: left;
+}
+
+/* Course / Semester blocks */
+.year-block {
+	margin: 1.25rem 0 1.75rem 0;
+	padding: 1rem 1.25rem;
+	background-color: var(--success-background);
+	border: 1px solid var(--success);
+	border-radius: 8px;
+}
+
+.year-block > h3 {
+	margin-top: 0;
+	font-size: 1.2rem;
+	color: var(--tertiary);
+}
+
+.ue-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(450px, 100%), 1fr));
+	gap: 0.9rem;
+	margin-top: 0.85rem;
+}
+
+.ue-card {
+	min-width: 0;
+	background-color: rgba(25, 26, 25, 0.65);
+	border: 1px solid var(--main500);
+	border-left: 3px solid var(--secondary500);
+	border-radius: 0 8px 8px 0;
+	padding: 0.85rem 1rem;
+	text-align: left;
+}
+
+.ue-card h4 {
+	margin: 0 0 0.45rem 0;
+	font-size: 1rem;
+	color: var(--accent);
+}
+
+.ue-badge {
+	display: inline-block;
+	font-size: 0.78rem;
+	font-weight: 600;
+	padding: 1px 7px;
+	border-radius: 999px;
+	background-color: rgba(78, 159, 61, 0.18);
+	color: var(--tertiary100);
+	border: 1px solid var(--secondary500);
+	margin-left: 0.35rem;
+	vertical-align: middle;
+}
+
+.ue-card ul {
+	margin: 0.35rem 0 0 0;
+	padding-left: 1.2rem;
+	text-align: left;
+}
+
+.ue-card li {
+	margin: 0.25rem 0;
+	font-size: 0.93rem;
+}
+
+.ue-note {
+	font-size: 0.88rem;
+	color: var(--light-gray);
+	margin: 0.35rem 0;
+}
+
+/* Native details/summary accordion for L2/L3 or extra info */
+details.semestre-details {
+	margin-top: 0.9rem;
+	border: 1px solid var(--main500);
+	border-radius: 8px;
+	padding: 0.75rem 1rem;
+	background-color: rgba(25, 26, 25, 0.45);
+}
+
+details.semestre-details summary {
+	cursor: pointer;
+	font-weight: 600;
+	color: var(--tertiary100);
+	user-select: none;
+}
+
+details.semestre-details summary:hover {
+	color: var(--tertiary);
+}
+
+details.semestre-details[open] summary {
+	margin-bottom: 0.75rem;
+	border-bottom: 1px solid var(--main500);
+	padding-bottom: 0.45rem;
+}
+
+/* Responsive tweaks */
+@media screen and (width >= 1800px) {
+	.ue-grid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+}
+
+@media screen and (width < 650px) {
+	.year-block {
+		padding: 0.85rem;
+	}
+}
+
